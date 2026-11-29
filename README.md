@@ -20,3 +20,5 @@ Undergraduate Computer Engineering student @ KMUTT
     <img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+
+![Unicorn](./unicorn_gif.gif)
