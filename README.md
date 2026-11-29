@@ -1,10 +1,22 @@
-# Hey, Im Feen .
+# Yo, I'm Phoorin. 👋
 
-**Phoorin Chinphuad** · 4th-year Computer Engineering student @ KMUTT (CPE37)
+Undergraduate Computer Engineering student @ KMUTT
 
-- Former Data Analysis Intern @ **PTTEP**
-- Exploring the world of data, ai and software development
+- *Ex- QA Engineer* @ SCB x KMUTT
+- *Ex- Data Analysis Intern* @ PTTEP
+- *AI Engineer Intern* @ Elegance Consultant
+- *Risk Management Intern* @ InnovestX
 
-# Contact
+---
 
-[Email me](mailto:pheen.phoorin@gmail.com) · [GitHub](https://github.com/2005fpp)
+<p align="center">
+  <a href="mailto:pheen.phoorin@gmail.com">
+    <img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/2005fpp">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/2005fpp">
+    <img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
