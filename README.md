@@ -21,4 +21,6 @@ Undergraduate Computer Engineering student @ KMUTT
   </a>
 </p>
 
-![Unicorn](./unicorn_gif.gif)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/2005fpp/2005fpp/main/unicorn_gif.gif" width="300" alt="Unicorn" />
+</p>
